@@ -1,0 +1,40 @@
+encoder:
+  model: Qwen/Qwen3-Embedding-8B
+  max_length: 4096
+  batch_size: 5
+  devices:
+  - 0
+  int8: true
+epochs: 50
+folds: 5
+seed: 42
+bins: 10
+params:
+  text_depth: 2
+  head_depth: 2
+  text_w0: 512
+  head_w0: 192
+  hidden: 256
+  title_dim: 4096
+  skills_dim: 2048
+  desc_dim: 4096
+  loc_qdim: 2048
+  com_qdim: 256
+  cat_emb: 64
+  qwen_proj: 64
+  num_proj_dim: 32
+  p_text: 0.7
+  p_head: 0.3
+  emb_drop: 0.25
+  loc_drop: 0.5
+  lr: 0.002807663714760395
+  weight_decay: 0.0016907737302057136
+  eta_min: 1.9594795642165243e-05
+  warmup_frac: 0.09100274874015497
+  grad_clip: 1.908470137407744
+  beta2: 0.990498140192919
+  loss: huber
+  huber_delta: 0.6567969955131919
+  batch_size: 512
+  com_min_freq: 3
+  loc_min_freq: 2

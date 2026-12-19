@@ -1,0 +1,16 @@
+/NN_1.ipynb
+.venv/
+__pycache__/
+.ruff_cache/
+.ipynb_checkpoints/
+.env*
+datasets/
+artifacts/
+final_embs/
+*.csv
+*.npy
+*.pt
+*.safetensors
+.idea/
+.vscode/
+.DS_Store
